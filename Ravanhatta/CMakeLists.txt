@@ -16,6 +16,6 @@ juce_add_plugin(Ravanhatta
 
 target_sources(Ravanhatta PRIVATE Source/Plugin.cpp)
 target_compile_definitions(Ravanhatta PUBLIC JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0 JUCE_VST3_CAN_REPLACE_VST2=0)
-target_link_libraries(SingingSaw
+target_link_libraries(Ravanhatta
     PRIVATE juce::juce_audio_utils
     PUBLIC juce::juce_recommended_config_flags juce::juce_recommended_warning_flags)
